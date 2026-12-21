@@ -110,7 +110,10 @@ onShow(() => {
       @refresh="refreshWeather({ force: true })"
       @pick-city="openCityPicker"
     />
+<!--这段模板是首页“近日手记”模块的标题头：左边用装饰竖条和衬线标题标明区块，右边提供“全部目录”跳转入口，点击后通过 uni.switchTab 切到日记列表 Tab 页。
 
+
+  -->
     <view class="home__section">
       <view class="home__section-head">
         <view class="home__section-title-wrap">
