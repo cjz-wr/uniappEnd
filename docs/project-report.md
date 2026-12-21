@@ -291,6 +291,7 @@ vite v5.2.8 dev server running at http://localhost:5173/
 22. 刷新后数据持久化
 23. 城市弹层不被 TabBar 遮挡且可切换城市
 24. 无 JS 运行时报错
+25. 全部测试
 
 ### 7.3 验证中发现并修复的缺陷
 
