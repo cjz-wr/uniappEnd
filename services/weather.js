@@ -28,7 +28,7 @@ export function readCachedWeather(now = Date.now()) {
     return null
   }
 }
-
+// **把天气数据存入本地缓存**
 export function writeCachedWeather(data, now = Date.now()) {
   try {
     uni.setStorageSync(CACHE_KEY, { savedAt: now, data })
